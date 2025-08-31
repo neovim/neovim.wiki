@@ -70,7 +70,7 @@ Choose an [existing issue](https://github.com/neovim/neovim/labels/gsoc), or [cr
 
 Below are some suggested issues. These are starting points. Your proposal should start with (1) a "Problem" section that describes the problem being solved, followed by (2) your proposed solution to the problem, including implementation details and constraints.
 
-## multibuffer: many buffers stitched together as one virtual buffer
+## Multibuffer: many buffers stitched together as one virtual buffer
 
 - Size: 350 hours
 - Difficulty: Hard
@@ -89,6 +89,24 @@ todo
 
 todo
 
+## Run Neovim in a web browser
+
+- Size: 350 hours
+- Difficulty: Hard
+- Desirable Skills:
+    - C
+    - javascript/wasm
+- Code license: Apache 2.0
+- Mentor: TBD
+- Tracking issue: https://github.com/neovim/neovim/issues/35567
+
+**Description:**
+
+todo
+
+**Expected Result:**
+
+- Build system has a task which compiles Nvim to javascript or webassembly and runs fully in-browser
 
 
 # GSoC Ideas 2025
