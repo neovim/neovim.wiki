@@ -39,7 +39,7 @@ Ask questions here:
 - https://github.com/neovim/neovim/discussions
 - https://matrix.to/#/#neovim:matrix.org
 
-Do *not* ask general GSoC questions on [the issue tracker](https://github.com/neovim/neovim/issues); use [discussions](https://github.com/neovim/neovim/discussions) for that. **Do not ask "where do I start?"** on the issue tracker. *Do* comment on related issues to ask specific technical questions about about them. If your question is not specific to an issue, open a [discussion](https://github.com/neovim/neovim/discussions).
+Do *not* ask general GSoC questions on [the issue tracker](https://github.com/neovim/neovim/issues); use [discussions](https://github.com/neovim/neovim/discussions) for that. **Do not ask "where do I start?"** on the issue tracker. *Do* comment on related issues to ask specific technical questions about an issue. If your question is not specific to an issue, open a [discussion](https://github.com/neovim/neovim/discussions).
 
 # Making a proposal
 
