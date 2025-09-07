@@ -9,7 +9,7 @@ The Neovim source has roots going back to 1987 which means libraries such as [li
 
 # Getting started
 
-Proposals are tracked as [issues with the "gsoc" label](https://github.com/neovim/neovim/labels/gsoc). We are happy to hear other ideas you may have, just [create a new issue](https://github.com/neovim/neovim/issues/new?template=feature_request.yml&labels=gsoc) and mention that it's for GSoC. Because communication is a big part of open source development you are expected to get in touch with us before making your application. See [Where to ask questions](#where-to-ask-questions).
+Proposals (and the final "work submission") are tracked as [issues with the "gsoc" label](https://github.com/neovim/neovim/labels/gsoc). We are happy to hear other ideas you may have, just [create a new issue](https://github.com/neovim/neovim/issues/new?template=feature_request.yml&labels=gsoc) and mention that it's for GSoC. Because communication is a big part of open source development you are expected to get in touch with us before making your application. See [Where to ask questions](#where-to-ask-questions).
 
 To get familiar with the project, 
 
@@ -39,7 +39,7 @@ Ask questions here:
 - https://github.com/neovim/neovim/discussions
 - https://matrix.to/#/#neovim:matrix.org
 
-Do *not* ask general GSoC questions on [the issue tracker](https://github.com/neovim/neovim/issues). *Do* use the issue tracker to ask specific technical questions about your proposal. Do not ask "where do I start?" on the issue tracker.
+Do *not* ask general GSoC questions on [the issue tracker](https://github.com/neovim/neovim/issues); use [discussions](https://github.com/neovim/neovim/discussions) for that. **Do not ask "where do I start?"** on the issue tracker. *Do* comment on related issues to ask specific technical questions about about them. If your question is not specific to an issue, open a [discussion](https://github.com/neovim/neovim/discussions).
 
 # Making a proposal
 
