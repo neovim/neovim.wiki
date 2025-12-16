@@ -6,8 +6,12 @@
 
 ## For Users
 
-See https://neovim.io/doc/
+- https://neovim.io/doc/
 
 ## For Developers
 
-See https://neovim.io/doc/
+- https://neovim.io/doc/
+
+## GSoC
+
+- https://github.com/neovim/neovim/wiki/Google-Summer-of-Code
