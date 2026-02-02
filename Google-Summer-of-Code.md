@@ -9,13 +9,13 @@ The Neovim source has roots going back to 1987 which means libraries such as [li
 
 # Getting started
 
-Proposals (and the final "work submission") are tracked as [issues with the "gsoc" label](https://github.com/neovim/neovim/labels/gsoc). We are happy to hear other ideas you may have, just [create a new issue](https://github.com/neovim/neovim/issues/new?template=feature_request.yml&labels=gsoc) and mention that it's for GSoC. Because communication is a big part of open source development you are expected to get in touch with us before making your application. See [Where to ask questions](#where-to-ask-questions).
+Proposals (and the final "work submission") are tracked as [discussions with the "gsoc" label](https://github.com/neovim/neovim/discussions?discussions_q=label%3Agsoc). We are happy to hear other ideas you may have, just [create a new discussion](https://github.com/neovim/neovim/discussions/new?category=ideas&labels=gsoc) and mention that it's for GSoC. Because communication is a big part of open source development you are expected to get in touch with us before making your application. See [Where to ask questions](#where-to-ask-questions).
 
 To get familiar with the project, 
 
 - read [CONTRIBUTING.md](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)
 - try a small coding task (choose from [complexity:low](https://github.com/neovim/neovim/issues?q=is%3Aopen+is%3Aissue+label%3Acomplexity%3Alow) issues)
-    - working on concrete tasks in the existing codebase, even if the tasks are unrelated to your proposal, gives us an important signal about your work style and communication. This is a key component of a successful proposal.
+    - working on concrete tasks in the existing codebase, even if the tasks are unrelated to your proposal, gives us a valuable signal about your work style and communication. This is a key component of a successful proposal.
 
 To get familiar with GSoC, read their materials. Especially:
 
