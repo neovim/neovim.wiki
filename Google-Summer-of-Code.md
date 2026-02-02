@@ -24,6 +24,10 @@ To get familiar with GSoC, read their materials. Especially:
 
 Note: this year we will likely accept 1-2 students. We expect to get more strong proposals than available slots, so we will need to turn some good proposals down.
 
+## AI-assisted work
+
+AI-assisted work is fine, but you are expected to distill the AI output into its essentials, reducing verbosity and removing "slop" such as irrelevant markdown files, misplaced tests, etc. We will ignore/close AI-assisted PRs that are overly verbose and include AI-generated slop.
+
 ## Tips
 
 - Anywhere a Vim concept (such as "textlock") is mentioned, you can find what it means by using the `:help` command in Nvim (`:help textlock`).
