@@ -30,7 +30,7 @@ AI-assisted work is fine, but:
 
 - We cannot spend our time reviewing your AI output; it is *your* responsibility to review the AI output before asking *humans* to review it.
 - You are expected to distill the AI output into its essentials, reducing verbosity and removing "slop" such as irrelevant markdown files, misplaced or redundant tests, etc.
-- You are expected to ensure that the AI solution makes sense in the context of the Neovim codebase, and that is follows documented conventions and patterns.
+- You are expected to ensure that the AI solution makes sense in the context of the Neovim codebase, and that it follows documented conventions and patterns.
 
 **We will close AI-assisted PRs that are overly verbose or include AI-generated slop.**
 
@@ -117,11 +117,35 @@ todo
 **Expected Result:**
 
 - Build system has a task which compiles Nvim to javascript or webassembly and runs fully in-browser
+- The task runs in CI and produces a usable artifact.
+
+## Restore `:terminal` buffers after restart
+
+- Size: 175 hours
+- Difficulty: Medium
+- Desirable Skills:
+    - Lua
+    - C (minimal)
+- Code license: Apache 2.0
+- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
+- Tracking issue: https://github.com/neovim/neovim/issues/28297
+
+**Description:**
+
+Currently, the contents of `:terminal` buffers isn't preserved after Nvim restarts. Or when a `:terminal` buffer is closed, its contents can't be reloaded.
+
+**Expected Result:**
+
+- `:terminal` buffer contents can be saved to the filesystem.
+- User has a way to view saved terminal buffers and reload them.
+- Visiting a "mark" in a terminal buffer reloads the terminal buffer if it's not loaded.
+- `:terminal` buffers optionally are included in Nvim "session" files and restored when the session is reloaded.
+
 
 
 # GSoC Ideas 2025
 
-## AI primitives
+## ✅ (DONE) AI primitives
 
 - Size: 350 hours
 - Difficulty: Medium
@@ -139,10 +163,10 @@ Although Nvim doesn't plan to include AI features by default, it should provide 
 
 Identify and implement Nvim features that make it easy for users to build high-quality AI "chat" and "completion" plugins. For example:
 
-- Support `textDocument/inlineCompletion` from the LSP 3.18 spec.
-- Add a way to mark a buffer or window as "busy" or "in progress", that works with the default statusline (and custom statuslines).
-- Add a "progress meter" interface to the Nvim standard library.
-- Improvements to the "prompt buffer" concept
+- ✅ Support `textDocument/inlineCompletion` from the LSP 3.18 spec.
+- ✅ Add a way to mark a buffer or window as "busy" or "in progress", that works with the default statusline (and custom statuslines).
+- ✅ Add a "progress meter" interface to the Nvim standard library.
+- ✅ Improvements to the "prompt buffer" concept
     - multiline input
     - paste into the prompt
     - a builtin "filetype" with standard highlighting
@@ -168,28 +192,6 @@ Developing/troubleshooting plugins has friction because "restarting" Nvim requir
 **Expected Result:**
 
 Implement a `:restart` command which allows Nvim to restart itself. This will involve some knowledge of inter-process communication / RPC.
-
-## Restore `:terminal` buffers after restart
-
-- Size: 175 hours
-- Difficulty: Easy
-- Desirable Skills:
-    - Lua
-    - C (minimal)
-- Code license: Apache 2.0
-- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
-- Tracking issue: https://github.com/neovim/neovim/issues/28297
-
-**Description:**
-
-Currently, the contents of `:terminal` buffers isn't preserved after Nvim restarts. Or when a `:terminal` buffer is closed, its contents can't be reloaded.
-
-**Expected Result:**
-
-- `:terminal` buffer contents can be saved to the filesystem.
-- User has a way to view saved terminal buffers and reload them.
-- Visiting a "mark" in a terminal buffer reloads the terminal buffer if it's not loaded.
-- `:terminal` buffers optionally are included in Nvim "session" files and restored when the session is reloaded.
 
 ## "Remote SSH" features
 
