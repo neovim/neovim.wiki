@@ -26,7 +26,13 @@ Note: this year we will likely accept 1-2 students. We expect to get more strong
 
 ## AI-assisted work
 
-AI-assisted work is fine, but you are expected to distill the AI output into its essentials, reducing verbosity and removing "slop" such as irrelevant markdown files, misplaced tests, etc. We will ignore/close AI-assisted PRs that are overly verbose and include AI-generated slop.
+AI-assisted work is fine, but:
+
+- We cannot spend our time reviewing your AI output; it is *your* responsibility to review the AI output before asking *humans* to review it.
+- You are expected to distill the AI output into its essentials, reducing verbosity and removing "slop" such as irrelevant markdown files, misplaced or redundant tests, etc.
+- You are expected to ensure that the AI solution makes sense in the context of the Neovim codebase, and that is follows documented conventions and patterns.
+
+**We will close AI-assisted PRs that are overly verbose or include AI-generated slop.**
 
 ## Tips
 
