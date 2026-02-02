@@ -1,7 +1,8 @@
 # Introduction
 
 Neovim is a text editor based on Vim. One of the main [project goals](https://neovim.io/charter/) is to encourage hacking and collaboration.
-- Project ideas for [Google Summer of Code](https://summerofcode.withgoogle.com/) are tracked as [issues with the "gsoc" label](https://github.com/neovim/neovim/labels/gsoc).
+
+- Project proposals for [Google Summer of Code](https://summerofcode.withgoogle.com/) are tracked as [discussions](https://github.com/neovim/neovim/discussions?discussions_q=label%3Agsoc).
 - These projects may require familiarity with C, Lua, and Vimscript.
 - Documentation for Neovim developers is here: https://neovim.io/doc/user/develop.html
 
