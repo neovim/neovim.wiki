@@ -74,9 +74,13 @@ Below are some suggested issues. These are starting points. If you have a great 
 
 # GSoC Ideas 2026
 
-## Proposals are [tracked as issues](https://github.com/neovim/neovim/labels/gsoc)
+## Proposals are [tracked as discussions](https://github.com/neovim/neovim/discussions)
 
-Choose an [existing issue](https://github.com/neovim/neovim/labels/gsoc), or [create a new issue](https://github.com/neovim/neovim/issues/new?template=feature_request.yml&labels=gsoc).
+Proposals are tracked as [discussions](https://github.com/neovim/neovim/discussions) which implement features [tracked as issues](https://github.com/neovim/neovim/labels/gsoc).
+
+1. Choose an [existing issue](https://github.com/neovim/neovim/labels/gsoc), or [create a new issue](https://github.com/neovim/neovim/issues/new?template=feature_request.yml&labels=gsoc) to outline a feature/project proposal.
+    - Your proposal and work will not be discussed on the issue itself. Use discussions for that.
+2. Create a [discussion](https://github.com/neovim/neovim/discussions) to ask questions, talk about your idea(s), and (later) discuss your progress.
 
 Below are some suggested issues. These are starting points. Your proposal should start with (1) a "Problem" section that describes the problem being solved, followed by (2) your proposed solution to the problem, including implementation details and constraints.
 
