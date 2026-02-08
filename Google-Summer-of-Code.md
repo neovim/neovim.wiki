@@ -6,11 +6,11 @@ Neovim is a text editor based on Vim. One of the main [project goals](https://ne
 - These projects may require familiarity with C, Lua, and Vimscript.
 - Documentation for Neovim developers is here: https://neovim.io/doc/user/develop.html
 
-The Neovim source has roots going back to 1987 which means libraries such as [libuv](https://github.com/libuv/libuv) were not around at that time. The codebase can be made easier to maintain and understand by using these libraries. Project ideas that involve working heavily with internals will in general be more difficult than project ideas that "simply" add new features. However working with older/complex parts of the code base can also provide valuable learning feedback for writing simpler and more maintainable code.
+The Neovim source has roots going back to 1987 which means libraries such as [libuv](https://github.com/libuv/libuv) were not around at that time. The codebase can be made easier to maintain and understand by using these libraries. Project ideas that heavily involve "internals" will in general be more difficult than project ideas that add new features. However working with older/complex parts of the code base can also provide valuable learning feedback for writing simpler and more maintainable code.
 
 # Getting started
 
-Proposals (and the final "work submission") are tracked as [discussions with the "gsoc" label](https://github.com/neovim/neovim/discussions?discussions_q=label%3Agsoc). We are happy to hear other ideas you may have, just [create a new discussion](https://github.com/neovim/neovim/discussions/new?category=ideas&labels=gsoc) and mention that it's for GSoC. Because communication is a big part of open source development you are expected to get in touch with us before making your application. See [Where to ask questions](#where-to-ask-questions).
+Proposals (and the final "work submission") are tracked as [discussions with the "gsoc" label](https://github.com/neovim/neovim/discussions?discussions_q=label%3Agsoc). We are happy to hear other ideas you may have, just [create a new discussion](https://github.com/neovim/neovim/discussions/new?category=ideas&labels=gsoc) and mention that it's for GSoC. Because communication is a big part of open source development you are expected to get in touch with us before sending your proposal, see [Where to ask questions](#where-to-ask-questions).
 
 To get familiar with the project, 
 
