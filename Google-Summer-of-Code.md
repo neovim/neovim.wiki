@@ -4,7 +4,7 @@ Neovim is a text editor based on Vim. One of the main [project goals](https://ne
 
 - Project proposals for [Google Summer of Code](https://summerofcode.withgoogle.com/) are tracked as [discussions](https://github.com/neovim/neovim/discussions?discussions_q=label%3Agsoc).
 - These projects may require familiarity with C, Lua, and Vimscript.
-- Documentation for Neovim developers is here: https://neovim.io/doc/user/develop.html
+- Documentation for Neovim developers is here: https://neovim.io/doc/user/dev.html
 
 The Neovim source has roots going back to 1987 which means libraries such as [libuv](https://github.com/libuv/libuv) were not around at that time. The codebase can be made easier to maintain and understand by using these libraries. Project ideas that heavily involve "internals" will in general be more difficult than project ideas that add new features. However working with older/complex parts of the code base can also provide valuable learning feedback for writing simpler and more maintainable code.
 
