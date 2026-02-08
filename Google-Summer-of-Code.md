@@ -146,6 +146,76 @@ Currently, the contents of `:terminal` buffers isn't preserved after Nvim restar
 - Visiting a "mark" in a terminal buffer reloads the terminal buffer if it's not loaded.
 - `:terminal` buffers optionally are included in Nvim "session" files and restored when the session is reloaded.
 
+## Visual-first editing
+
+- Size: 350 hours
+- Difficulty: Medium-Hard
+- Desirable Skills:
+    - C and Lua
+    - Familiar with event-loop programming model
+- Code license: Apache 2.0
+- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
+- Tracking issue: https://github.com/neovim/neovim/issues/16296
+
+**Description:**
+
+Vim tradtionally has a "verb-object" editing model, whereas editors like kakoune and helix have "object-verb". The existing visual-mode in Nvim could be enhanced to support this in Nvim.
+
+**Expected Result:**
+
+Visual-mode in Nvim becomes more intuitive and useful:
+
+- it can be repeated with dot (.)
+- introduce a modifier similar to `v`, except normal-mode commands work in this mode, after the "selection" is chosen.
+
+## GUI Features
+
+- Size: 175 hours
+- Difficulty: Medium-Hard
+- Desirable Skills:
+    - C and related tools
+    - Familiar with event-loop programming model
+- Code license: Apache 2.0
+- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
+
+**Description:**
+
+Nvim GUIs are implemented as processes communicating with Nvim. Originally the UI protocol exposed most functionality as a single, terminal-like screen grid. Work has been done to allow UIs (including embeddings in GUI editors, like VSCode) to render the screen layout themselves, based on semantic updates from Nvim. Some screen elements like the cmdline, popupmenu and message area has been externalized. As a result of a 2018 [GSOC project](https://github.com/neovim/neovim/issues/8320), windows can be drawn on separate grids.
+
+**Expected Result:**
+
+Further improvements to the GUI protocol.
+
+Some UIs want to render the buffer contents themselves. A solution would be a UI protocol mode, where the rendered grid is not used, rather all decorations, such as syntax highlighting, conceals, virtual text are transmitted for the current viewport. Such an UI would be able to render text without the restrictions of the builtin monospace grid. Then the UI should be able to inform nvim about usage of virtual columns and wrapping, so that vim commands such as `gj` are consistent with how text is presented to the user.
+
+Another path is to improve the core Nvim grid model. We could allow the width and height of cells be different for each row. This would allow for heading text with different font size, and pictures rendered inside windows.
+
+Putting forward your own ideas of UI improvements is encouraged. Read the [docs](https://github.com/neovim/neovim/blob/master/runtime/doc/ui.txt) for the implemented extensions as well as the [tracking issue](https://github.com/neovim/neovim/issues/9421) for ongoing/planned work, as a starting point.
+
+
+
+
+## IDE "Vim mode"
+
+- Size: 175 hours
+- Difficulty: Medium
+- Desirable Skills:
+    - Familiar with RPC
+- Code license: Apache 2.0
+- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
+
+**Description:**
+
+Implement "Vim mode" in an editor/IDE (such as IntelliJ) by embedding a `nvim` instance.
+
+**Expected Result:**
+
+Full Nvim editing should be available in the editor/IDE, while also allowing the user to use the native editor/IDE features.
+
+Examples:
+
+- [VSCode integration](https://github.com/asvetliakov/vscode-neovim)
+- [Sublime Text integration](https://github.com/lunixbochs/actualvim)
 
 
 # GSoC Ideas 2025
@@ -226,76 +296,6 @@ Introduce a command or some sort of interface that Allows the user to:
 5. the local nvim UI controls the remote nvim server, and you can use it to work on the remote machine very much like a local nvim.
 
 
-## Visual-first editing
-
-- Size: 350 hours
-- Difficulty: Medium-Hard
-- Desirable Skills:
-    - C and Lua
-    - Familiar with event-loop programming model
-- Code license: Apache 2.0
-- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
-- Tracking issue: https://github.com/neovim/neovim/issues/16296
-
-**Description:**
-
-Vim tradtionally has a "verb-object" editing model, whereas editors like kakoune and helix have "object-verb". The existing visual-mode in Nvim could be enhanced to support this in Nvim.
-
-**Expected Result:**
-
-Visual-mode in Nvim becomes more intuitive and useful:
-
-- it can be repeated with dot (.)
-- introduce a modifier similar to `v`, except normal-mode commands work in this mode, after the "selection" is chosen.
-
-## GUI Features
-
-- Size: 175 hours
-- Difficulty: Medium-Hard
-- Desirable Skills:
-    - C and related tools
-    - Familiar with event-loop programming model
-- Code license: Apache 2.0
-- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
-
-**Description:**
-
-Nvim GUIs are implemented as processes communicating with Nvim. Originally the UI protocol exposed most functionality as a single, terminal-like screen grid. Work has been done to allow UIs (including embeddings in GUI editors, like VSCode) to render the screen layout themselves, based on semantic updates from Nvim. Some screen elements like the cmdline, popupmenu and message area has been externalized. As a result of a 2018 [GSOC project](https://github.com/neovim/neovim/issues/8320), windows can be drawn on separate grids.
-
-**Expected Result:**
-
-Further improvements to the GUI protocol.
-
-Some UIs want to render the buffer contents themselves. A solution would be a UI protocol mode, where the rendered grid is not used, rather all decorations, such as syntax highlighting, conceals, virtual text are transmitted for the current viewport. Such an UI would be able to render text without the restrictions of the builtin monospace grid. Then the UI should be able to inform nvim about usage of virtual columns and wrapping, so that vim commands such as `gj` are consistent with how text is presented to the user.
-
-Another path is to improve the core Nvim grid model. We could allow the width and height of cells be different for each row. This would allow for heading text with different font size, and pictures rendered inside windows.
-
-Putting forward your own ideas of UI improvements is encouraged. Read the [docs](https://github.com/neovim/neovim/blob/master/runtime/doc/ui.txt) for the implemented extensions as well as the [tracking issue](https://github.com/neovim/neovim/issues/9421) for ongoing/planned work, as a starting point.
-
-
-
-
-## IDE "Vim mode"
-
-- Size: 175 hours
-- Difficulty: Medium
-- Desirable Skills:
-    - Familiar with RPC
-- Code license: Apache 2.0
-- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
-
-**Description:**
-
-Implement "Vim mode" in an editor/IDE (such as IntelliJ) by embedding a `nvim` instance.
-
-**Expected Result:**
-
-Full Nvim editing should be available in the editor/IDE, while also allowing the user to use the native editor/IDE features.
-
-Examples:
-
-- [VSCode integration](https://github.com/asvetliakov/vscode-neovim)
-- [Sublime Text integration](https://github.com/lunixbochs/actualvim)
 
 
 ---
@@ -493,6 +493,3 @@ Medium
 **Student:** ([@b-r-o-c-k](https://github.com/b-r-o-c-k))
 
 **Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
-
-
-
