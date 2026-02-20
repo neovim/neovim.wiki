@@ -176,7 +176,7 @@ Visual-mode in Nvim becomes more intuitive and useful:
     - C and related tools
     - Familiar with event-loop programming model
 - Code license: Apache 2.0
-- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk))
+- Mentor: Justin M. Keyes ([@justinmk](http://github.com/justinmk)), [@bfredl](http://github.com/bfredl)
 
 **Description:**
 
