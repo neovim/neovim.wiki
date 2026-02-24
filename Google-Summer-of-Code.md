@@ -93,7 +93,7 @@ Below are some suggested issues. These are starting points. Your proposal should
     - C
     - Lua
 - Code license: Apache 2.0
-- Mentor: TBD
+- Mentor: [@bfredl](http://github.com/bfredl)
 - Tracking issue: https://github.com/neovim/neovim/issues/30463
 
 **Description:**
@@ -112,7 +112,7 @@ todo
     - C
     - javascript/wasm
 - Code license: Apache 2.0
-- Mentor: TBD
+- Mentor: [@bfredl](http://github.com/bfredl)
 - Tracking issue: https://github.com/neovim/neovim/issues/35567
 
 **Description:**
