@@ -48,6 +48,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | Terminal Wrapper | [glrnvim](https://github.com/beeender/glrnvim)                                |                         |
 | VSCode           | [VSCodeVim](https://github.com/VSCodeVim/Vim)                                 |                         |
 | VSCode           | [VSCode Neovim](https://github.com/asvetliakov/vscode-neovim)                 |                         |
+| Zig              | [zonvie](https://github.com/akiyosi/zonvie)                                   |                         |
 
 
 ## API clients
