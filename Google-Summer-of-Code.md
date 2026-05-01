@@ -61,19 +61,26 @@ The application period for GSOC is March 16-31 ([Timeline](https://developers.go
 
 ## Tips for a successful application
 
-A **successful proposal** will have the following:
+1. The most important factor for deciding to accept a project is seeing the student's **work practices**. Concretely, it greatly raises confidence if the student:
+    - makes bug fixes or improvements which give evidence that the student clearly knows how to find solutions and understand docs and the codebase,
+    - and asks specific *targeted* questions when stuck (not general "where should I start" questions)
+    - and then gets to a working solution that *follows our common practices* (based on our docs + other PRs/commits),
+    - *without* having to be reminded by reviewers.
+2. The next-most important factor is feasibility and clarity of the proposal.
+    - Describe the problem clearly, without verbosity.
+        - Minimal verbosity/buzzwords. Vague descriptions lower confidence.
+    - Limit the scope to something that can actually be done (in ~3 months).
+        - An explicit **Out of Scope** section is often a very good idea.
+    - Appendix that links to:
+        1. Draft PR (or code pasted into the proposal) that shows how your idea is feasible, in code.
+        2. Neovim PR(s) that you worked on. This demonstrates your approach to understanding the codebase and executing real work. Working on concrete tasks in the existing codebase, even if the tasks are unrelated to your proposal, gives us an important signal about your work style and communication.
+    - Note: we are happy to redefine the scope of a proposal for students that otherwise inspire confidence.
 
-- Start by describing the problem briefly.
-- The rest of the proposal should give confidence that it can actually be done. 
-    - Concrete description of the technical approach, and implementation (code), increases confidence that the proposal is feasible in the timeline and the contributor is capable of delivering it.
-- Minimal verbosity/buzzwords. Vague descriptions lower confidence.
-- Appendix that links to:
-    1. Draft PR (or code pasted into the proposal) that shows how your idea is feasible, in code.
-    2. Neovim PR(s) that you worked on. This is the main way to demonstrate your approach to understanding the codebase and executing real work. Working on concrete tasks in the existing codebase, even if the tasks are unrelated to your proposal, gives us an important signal about your work style and communication. This is a key component of a successful proposal.
 
-Below are some suggested issues. These are starting points. If you have a great idea, propose it!
 
 # GSoC Ideas 2026
+
+Below are some suggested issues. These are starting points. If you have a another idea, propose it!
 
 ## Proposals are [tracked as discussions](https://github.com/neovim/neovim/discussions)
 
