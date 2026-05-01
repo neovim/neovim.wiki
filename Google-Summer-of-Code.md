@@ -61,14 +61,13 @@ The application period for GSOC is March 16-31 ([Timeline](https://developers.go
 
 ## Tips for a successful application
 
-1. The most important factor for deciding to accept a project is seeing the student's **work practices**. Concretely, it greatly raises confidence if the student:
+1. The most important factor is seeing the student's **work practices**. It greatly raises confidence if the student:
     - makes bug fixes or improvements which give evidence that the student clearly knows how to find solutions and understand docs and the codebase,
     - and asks specific *targeted* questions when stuck (not general "where should I start" questions)
     - and then gets to a working solution that *follows our common practices* (based on our docs + other PRs/commits),
-    - *without* having to be reminded by reviewers.
 2. The next-most important factor is feasibility and clarity of the proposal.
     - Describe the problem clearly, without verbosity.
-        - Minimal verbosity/buzzwords. Vague descriptions lower confidence.
+        - Avoid verbosity/buzzwords. Vague descriptions lower confidence.
     - Limit the scope to something that can actually be done (in ~3 months).
         - An explicit **Out of Scope** section is often a very good idea.
     - Appendix that links to:
