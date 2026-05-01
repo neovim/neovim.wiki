@@ -61,10 +61,12 @@ The application period for GSOC is March 16-31 ([Timeline](https://developers.go
 
 ## Tips for a successful application
 
-1. The most important factor is seeing the student's **work practices**. It greatly raises confidence if the student:
-    - makes bug fixes or improvements which give evidence that the student clearly knows how to find solutions and understand docs and the codebase,
-    - and asks specific *targeted* questions when stuck (not general "where should I start" questions)
-    - and then gets to a working solution that *follows our common practices* (based on our docs + other PRs/commits),
+1. The most important factor is seeing the student's **work practices**.
+    - Working on concrete tasks in the existing codebase, even if the tasks are unrelated to your proposal, gives us an important signal about your work style and communication. This demonstrates your approach to understanding the codebase and executing real work.
+    - It greatly raises confidence if the student:
+        - makes bug fixes or improvements which give evidence that the student clearly knows how to find solutions and understand docs and the codebase,
+        - and asks specific *targeted* questions when stuck (not general "where should I start" questions)
+        - and then gets to a working solution that *follows our common practices* (based on our docs + other PRs/commits),
 2. The next-most important factor is feasibility and clarity of the proposal.
     - Describe the problem clearly, without verbosity.
         - Avoid verbosity/buzzwords. Vague descriptions lower confidence.
@@ -72,7 +74,7 @@ The application period for GSOC is March 16-31 ([Timeline](https://developers.go
         - An explicit **Out of Scope** section is often a very good idea.
     - Appendix that links to:
         1. Draft PR (or code pasted into the proposal) that shows how your idea is feasible, in code.
-        2. Neovim PR(s) that you worked on. This demonstrates your approach to understanding the codebase and executing real work. Working on concrete tasks in the existing codebase, even if the tasks are unrelated to your proposal, gives us an important signal about your work style and communication.
+        2. Neovim PR(s) that you worked on.
     - Note: we are happy to redefine the scope of a proposal for students that otherwise inspire confidence.
 
 
