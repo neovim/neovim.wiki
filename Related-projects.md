@@ -22,7 +22,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | C++/Gtk          | [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | inactive (c. 2022-Dec)  |
 | curses/Python    | [mvilim/neovim-pytc-example](https://github.com/mvilim/neovim-pytc-example)   | inactive (c. 2021-Dec)  |
 | Direct2D         | [dontpanic92/dotnvim](https://github.com/dontpanic92/dotnvim)                 | inactive (c. 2021-Dec)  |
-| EFL              | [Eovim](https://github.com/jeanguyomarch/eovim)                               |                         |
+| EFL              | [Eovim](https://github.com/jeanguyomarch/eovim)                               | inactive (c. 2023-Aug   |
 | Electron UI      | [Envim](https://github.com/tksrsk/envim)                                      | active (c. 2026-May)    |
 | Electron UI      | [Uivonim](https://github.com/smolck/uivonim)                                  | inactive (c. 2023-Oct)  |
 | Electron UI      | [VV](https://github.com/vv-vim/vv)                                            | active (c. 2025-Aug)    |
@@ -31,12 +31,12 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | Go/OpenGL        | [Neoray](https://github.com/hismailbulut/Neoray)                              | active (c. 2025-Oct)    |
 | Go/Qt            | [Goneovim](https://github.com/akiyosi/goneovim)                               | inactive (c. 2026-Mar)  |
 | GTK/Python UI    | [rliang/nvim-pygtk3](https://github.com/rliang/nvim-pygtk3)                   |                         |
-| GTK/Python UI    | [Bominade (b8)](https://gitlab.com/afshar-oss/b8)                             |                         |
+| GTK/Python UI    | [Bominade (b8)](https://gitlab.com/afshar-oss/b8)                             | inactive (c. 2020-Mar)  |
 | GTK/Rust UI      | [daa84/neovim-gtk](https://github.com/daa84/neovim-gtk)                       | inactive (c. 2022-Jan)  |
 | GTK/Rust UI      | [Lyude/neovim-gtk](https://github.com/Lyude/neovim-gtk)                       | active (c. 2026-May)    |
 | GTK4/Rust UI     | [GNvim](https://github.com/vhakulinen/gnvim)                                  | active (c. 2026-Apr)    |
 | GTK4/Rust UI     | [Reovim](https://github.com/songww/reovim)                                    | inactive (c. 2022-Mar)  |
-| I3/Sway          | [Nwin](https://github.com/glacambre/nwin)                                     |                         |
+| I3/Sway          | [Nwin](https://github.com/glacambre/nwin)                                     | inactive (c. 2022-Jun)  |
 | JavaFX           | [jebberjeb/javafx-neovimpane](https://github.com/jebberjeb/javafx-neovimpane) |                         |
 | macOS            | [VimR](https://github.com/qvacua/vimr)                                        | active (c. 2026-Apr)    |
 | macOS            | [rogual/neovim-dot-app](https://github.com/rogual/neovim-dot-app)             |                         |
