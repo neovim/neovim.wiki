@@ -22,5 +22,6 @@ In November 2025, @justinmk has given a [2.5 hour long interview](https://youtu.
 
 In addition, some Neovim contributors have streamed developing Neovim on Twitch (in alphabetical order):
 
+* [@justinmk](https://www.youtube.com/@justinkz)
 * [@famiu](https://www.twitch.tv/fam1u)
 * [@tjdevries](https://www.twitch.tv/teej_dv/)
