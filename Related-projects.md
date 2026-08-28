@@ -28,6 +28,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | Electron UI      | [VV](https://github.com/vv-vim/vv)                                            | active (c. 2025-Aug)    |
 | Emacs            | [nvim-emacs-ui](https://github.com/altermo/nvim-emacs-ui)                     | active (c. 2026-Apr)    |
 | gnome-terminal   | [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-terminal-wrapper) |           |
+| Go/Gio           | https://github.com/kgfly/simplenvimeditor                                     | active (c. 2026-Aug)    |
 | Go/OpenGL        | [Neoray](https://github.com/hismailbulut/Neoray)                              | active (c. 2025-Oct)    |
 | Go/Qt            | [Goneovim](https://github.com/akiyosi/goneovim)                               | inactive (c. 2026-Mar)  |
 | GTK/Python UI    | [rliang/nvim-pygtk3](https://github.com/rliang/nvim-pygtk3)                   |                         |
