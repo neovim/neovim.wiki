@@ -47,6 +47,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | Qt Creator       | [sassanh/qnvim](https://github.com/sassanh/qnvim)                             | inactive (c. 2023-Apr)  |
 | Rust             | [Neovide](https://github.com/neovide/neovide)                                 | active (c. 2026-May)    |
 | Sublime Text     | [lunixbochs/actualvim](https://github.com/lunixbochs/actualvim)               |                         |
+| Swift/Cocoa      | [Nvmm](https://mowglii.com/nvmm/)                                             | active (c. 2026-Sep)    |
 | Terminal Wrapper | [glrnvim](https://github.com/beeender/glrnvim)                                |                         |
 | VSCode           | [VSCodeVim](https://github.com/VSCodeVim/Vim)                                 |                         |
 | VSCode           | [VSCode Neovim](https://github.com/asvetliakov/vscode-neovim)                 |                         |
@@ -112,3 +113,4 @@ This is software either targeted at Neovim or with support for it.
 - [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect): Restore tmux environment after system restart
 - [vmux](https://github.com/jceb/vmux): Vim/Neovim session handler within tmux
 - [Vroom](https://github.com/google/vroom): Way to specify Vim commands (actual input keys that that the user hits) and then verify Vim's output
+
