@@ -13,46 +13,46 @@ You can find Neovim plugins on these sites:
 
 _If you're working on a Neovim GUI, include it (alphabetically) below!_
 
-| Project                                                                       | Activity                | Platform         |
-|-------------------------------------------------------------------------------| :---------------------: |------------------|
-| [Bominade (b8)](https://gitlab.com/afshar-oss/b8)                             | inactive (c. 2020-Mar)  | GTK/Python UI    |
-| [btmux](https://github.com/buntec/btmux#neovim-gui)                           | active (c. 2026-Oct)    |                  |
-| [DinVim Vim for Mac](http://dinvim.com)                                       |                         | mac OS UI        |
-| [dontpanic92/dotnvim](https://github.com/dontpanic92/dotnvim)                 | inactive (c. 2021-Dec)  | Direct2D         |
-| [Envim](https://github.com/tksrsk/envim)                                      | active (c. 2026-May)    | Electron UI      |
-| [Eovim](https://github.com/jeanguyomarch/eovim)                               | inactive (c. 2023-Aug   | EFL              |
-| [etorth/libnvc](https://github.com/etorth/libnvc)                             |                         | C++/SDL2         |
-| [Firenvim](https://github.com/glacambre/firenvim)                             | active (c. 2026-May)    | Browsers         |
-| [FVim](https://github.com/yatli/fvim)                                         | inactive (c. 2024-Mar)  | Avalonia         |
-| [glrnvim](https://github.com/beeender/glrnvim)                                |                         | Terminal Wrapper |
-| [GNvim](https://github.com/vhakulinen/gnvim)                                  | active (c. 2026-Apr)    | GTK4/Rust UI     |
-| [Goneovim](https://github.com/akiyosi/goneovim)                               | inactive (c. 2026-Mar)  | Go/Qt            |
-| [jebberjeb/javafx-neovimpane](https://github.com/jebberjeb/javafx-neovimpane) |                         | JavaFX           |
-| [lunixbochs/actualvim](https://github.com/lunixbochs/actualvim)               |                         | Sublime Text     |
-| [Lyude/neovim-gtk](https://github.com/Lyude/neovim-gtk)                       | active (c. 2026-May)    | GTK/Rust UI      |
-| [mvilim/neovim-pytc-example](https://github.com/mvilim/neovim-pytc-example)   | inactive (c. 2021-Dec)  | curses/Python    |
-| [Neoray](https://github.com/hismailbulut/Neoray)                              | active (c. 2025-Oct)    | Go/OpenGL        |
-| [Neovide](https://github.com/neovide/neovide)                                 | active (c. 2026-May)    | Rust             |
-| [Neovim Qt](https://github.com/equalsraf/neovim-qt)                           | active (c. 2026-Apr)    | Qt 5             |
-| [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-terminal-wrapper) |           | gnome-terminal   |
-| [neovim-gtk](https://github.com/daa84/neovim-gtk)                             | inactive (c. 2022-Jan)  | GTK/Rust UI      |
-| [nvim-emacs-ui](https://github.com/altermo/nvim-emacs-ui)                     | active (c. 2026-Apr)    | Emacs            |
-| [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | inactive (c. 2022-Dec)  | C++/Gtk          |
-| [Nvmm](https://mowglii.com/nvmm/)                                             | active (c. 2026-Sep)    | macOS            |
-| [Nvy](https://github.com/RMichelsen/Nvy)                                      | inactive (c. 2024-Sep)  | C++/DirectWrite  |
-| [Nwin](https://github.com/glacambre/nwin)                                     | inactive (c. 2022-Jun)  | I3/Sway          |
-| [Reovim](https://github.com/songww/reovim)                                    | inactive (c. 2022-Mar)  | GTK4/Rust UI     |
-| [rliang/nvim-pygtk3](https://github.com/rliang/nvim-pygtk3)                   |                         | GTK/Python UI    |
-| [rogual/neovim-dot-app](https://github.com/rogual/neovim-dot-app)             |                         | macOS            |
-| [rohit-px2/nvui](https://github.com/rohit-px2/nvui)                           |                         | Qt 5             |
-| [sassanh/qnvim](https://github.com/sassanh/qnvim)                             | inactive (c. 2023-Apr)  | Qt Creator       |
-| [Simple Nvim Editor](https://github.com/kgfly/simplenvimeditor)               | active (c. 2026-Aug)    | Go/Gio           |
-| [Uivonim](https://github.com/smolck/uivonim)                                  | inactive (c. 2023-Oct)  | Electron UI      |
-| [VimR](https://github.com/qvacua/vimr)                                        | active (c. 2026-Apr)    | macOS            |
-| [VSCode Neovim](https://github.com/asvetliakov/vscode-neovim)                 |                         | VSCode           |
-| [VSCodeVim](https://github.com/VSCodeVim/Vim)                                 |                         | VSCode           |
-| [VV](https://github.com/vv-vim/vv)                                            | active (c. 2026-Aug)    | Electron UI      |
-| [zonvie](https://github.com/akiyosi/zonvie)                                   | active (c. 2026-May)    | Zig              |
+| Project                                                                       | Platform         | Activity                |
+|-------------------------------------------------------------------------------|------------------| :---------------------: |
+| [Bominade (b8)](https://gitlab.com/afshar-oss/b8)                             | GTK/Python UI    | inactive (c. 2020-Mar)  |
+| [btmux](https://github.com/buntec/btmux#neovim-gui)                           |                  | active (c. 2026-Oct)    |
+| [DinVim Vim for Mac](http://dinvim.com)                                       | mac OS UI        |                         |
+| [dontpanic92/dotnvim](https://github.com/dontpanic92/dotnvim)                 | Direct2D         | inactive (c. 2021-Dec)  |
+| [Envim](https://github.com/tksrsk/envim)                                      | Electron UI      | active (c. 2026-May)    |
+| [Eovim](https://github.com/jeanguyomarch/eovim)                               | EFL              | inactive (c. 2023-Aug   |
+| [etorth/libnvc](https://github.com/etorth/libnvc)                             | C++/SDL2         |                         |
+| [Firenvim](https://github.com/glacambre/firenvim)                             | Browsers         | active (c. 2026-May)    |
+| [FVim](https://github.com/yatli/fvim)                                         | Avalonia         | inactive (c. 2024-Mar)  |
+| [glrnvim](https://github.com/beeender/glrnvim)                                | Terminal Wrapper |                         |
+| [GNvim](https://github.com/vhakulinen/gnvim)                                  | GTK4/Rust UI     | active (c. 2026-Apr)    |
+| [Goneovim](https://github.com/akiyosi/goneovim)                               | Go/Qt            | inactive (c. 2026-Mar)  |
+| [jebberjeb/javafx-neovimpane](https://github.com/jebberjeb/javafx-neovimpane) | JavaFX           |                         |
+| [lunixbochs/actualvim](https://github.com/lunixbochs/actualvim)               | Sublime Text     |                         |
+| [Lyude/neovim-gtk](https://github.com/Lyude/neovim-gtk)                       | GTK/Rust UI      | active (c. 2026-May)    |
+| [mvilim/neovim-pytc-example](https://github.com/mvilim/neovim-pytc-example)   | curses/Python    | inactive (c. 2021-Dec)  |
+| [Neoray](https://github.com/hismailbulut/Neoray)                              | Go/OpenGL        | active (c. 2025-Oct)    |
+| [Neovide](https://github.com/neovide/neovide)                                 | Rust             | active (c. 2026-May)    |
+| [Neovim Qt](https://github.com/equalsraf/neovim-qt)                           | Qt 5             | active (c. 2026-Apr)    |
+| [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-termi gnome-terminal   |nal-wrapper) |           |
+| [neovim-gtk](https://github.com/daa84/neovim-gtk)                             | GTK/Rust UI      | inactive (c. 2022-Jan)  |
+| [nvim-emacs-ui](https://github.com/altermo/nvim-emacs-ui)                     | Emacs            | active (c. 2026-Apr)    |
+| [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | C++/Gtk          | inactive (c. 2022-Dec)  |
+| [Nvmm](https://mowglii.com/nvmm/)                                             | macOS            | active (c. 2026-Sep)    |
+| [Nvy](https://github.com/RMichelsen/Nvy)                                      | C++/DirectWrite  | inactive (c. 2024-Sep)  |
+| [Nwin](https://github.com/glacambre/nwin)                                     | I3/Sway          | inactive (c. 2022-Jun)  |
+| [Reovim](https://github.com/songww/reovim)                                    | GTK4/Rust UI     | inactive (c. 2022-Mar)  |
+| [rliang/nvim-pygtk3](https://github.com/rliang/nvim-pygtk3)                   | GTK/Python UI    |                         |
+| [rogual/neovim-dot-app](https://github.com/rogual/neovim-dot-app)             | macOS            |                         |
+| [rohit-px2/nvui](https://github.com/rohit-px2/nvui)                           | Qt 5             |                         |
+| [sassanh/qnvim](https://github.com/sassanh/qnvim)                             | Qt Creator       | inactive (c. 2023-Apr)  |
+| [Simple Nvim Editor](https://github.com/kgfly/simplenvimeditor)               | Go/Gio           | active (c. 2026-Aug)    |
+| [Uivonim](https://github.com/smolck/uivonim)                                  | Electron UI      | inactive (c. 2023-Oct)  |
+| [VimR](https://github.com/qvacua/vimr)                                        | macOS            | active (c. 2026-Apr)    |
+| [VSCode Neovim](https://github.com/asvetliakov/vscode-neovim)                 | VSCode           |                         |
+| [VSCodeVim](https://github.com/VSCodeVim/Vim)                                 | VSCode           |                         |
+| [VV](https://github.com/vv-vim/vv)                                            | Electron UI      | active (c. 2026-Aug)    |
+| [zonvie](https://github.com/akiyosi/zonvie)                                   | Zig              | active (c. 2026-May)    |
 
 ## API clients
 
@@ -114,3 +114,4 @@ This is software either targeted at Neovim or with support for it.
 - [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect): Restore tmux environment after system restart
 - [vmux](https://github.com/jceb/vmux): Vim/Neovim session handler within tmux
 - [Vroom](https://github.com/google/vroom): Way to specify Vim commands (actual input keys that that the user hits) and then verify Vim's output
+
