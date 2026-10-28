@@ -34,7 +34,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | [Neoray](https://github.com/hismailbulut/Neoray)                              | Go/OpenGL        | active (c. 2025-Oct)    |
 | [Neovide](https://github.com/neovide/neovide)                                 | Rust             | active (c. 2026-May)    |
 | [Neovim Qt](https://github.com/equalsraf/neovim-qt)                           | Qt 5             | active (c. 2026-Apr)    |
-| [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-termi gnome-terminal   |nal-wrapper) |           |
+| [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-terminal-wrapper) gnome-terminal |   |           |
 | [neovim-gtk](https://github.com/daa84/neovim-gtk)                             | GTK/Rust UI      | inactive (c. 2022-Jan)  |
 | [nvim-emacs-ui](https://github.com/altermo/nvim-emacs-ui)                     | Emacs            | active (c. 2026-Apr)    |
 | [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | C++/Gtk          | inactive (c. 2022-Dec)  |
@@ -114,4 +114,5 @@ This is software either targeted at Neovim or with support for it.
 - [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect): Restore tmux environment after system restart
 - [vmux](https://github.com/jceb/vmux): Vim/Neovim session handler within tmux
 - [Vroom](https://github.com/google/vroom): Way to specify Vim commands (actual input keys that that the user hits) and then verify Vim's output
+
 
