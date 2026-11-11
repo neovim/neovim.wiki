@@ -37,6 +37,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-terminal-wrapper) | gnome-terminal  |           |
 | [neovim-gtk](https://github.com/daa84/neovim-gtk)                             | GTK/Rust UI      | inactive (c. 2022-Jan)  |
 | [nvim-emacs-ui](https://github.com/altermo/nvim-emacs-ui)                     | Emacs            | active (c. 2026-Apr)    |
+| [nvim-gpui](https://github.com/imkerberos/nvim-gpui)                          | GPUI/Rust UI (macOS/Linux/Windows) | active (c. 2026-Nov) |
 | [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | C++/Gtk          | inactive (c. 2022-Dec)  |
 | [Nvmm](https://mowglii.com/nvmm/)                                             | macOS            | active (c. 2026-Sep)    |
 | [Nvy](https://github.com/RMichelsen/Nvy)                                      | C++/DirectWrite  | inactive (c. 2024-Sep)  |
@@ -114,6 +115,7 @@ This is software either targeted at Neovim or with support for it.
 - [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect): Restore tmux environment after system restart
 - [vmux](https://github.com/jceb/vmux): Vim/Neovim session handler within tmux
 - [Vroom](https://github.com/google/vroom): Way to specify Vim commands (actual input keys that that the user hits) and then verify Vim's output
+
 
 
 
