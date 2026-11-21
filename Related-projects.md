@@ -40,6 +40,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | [nvim-gpui](https://github.com/imkerberos/nvim-gpui)                          | GPUI/Rust UI (macOS/Linux/Windows) | active (c. 2026-Nov) |
 | [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | C++/Gtk          | inactive (c. 2022-Dec)  |
 | [Nvmm](https://mowglii.com/nvmm/)                                             | macOS            | active (c. 2026-Sep)    |
+| [nvright](https://github.com/johnright/nvright)                               | Windows/WSL      | active (c. 2026-Nov)    |
 | [Nvy](https://github.com/RMichelsen/Nvy)                                      | C++/DirectWrite  | inactive (c. 2024-Sep)  |
 | [Nwin](https://github.com/glacambre/nwin)                                     | I3/Sway          | inactive (c. 2022-Jun)  |
 | [Reovim](https://github.com/songww/reovim)                                    | GTK4/Rust UI     | inactive (c. 2022-Mar)  |
