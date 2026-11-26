@@ -19,6 +19,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | [btmux](https://github.com/buntec/btmux#neovim-gui)                           |                  | active (c. 2026-Oct)    |
 | [DinVim Vim for Mac](http://dinvim.com)                                       | mac OS UI        |                         |
 | [dontpanic92/dotnvim](https://github.com/dontpanic92/dotnvim)                 | Direct2D         | inactive (c. 2021-Dec)  |
+| Eitri                                                                         | GTK4/Rust UI (Linux) | active (c. 2026-Nov) |
 | [Envim](https://github.com/tksrsk/envim)                                      | Electron UI      | active (c. 2026-May)    |
 | [Eovim](https://github.com/jeanguyomarch/eovim)                               | EFL              | inactive (c. 2023-Aug   |
 | [etorth/libnvc](https://github.com/etorth/libnvc)                             | C++/SDL2         |                         |
