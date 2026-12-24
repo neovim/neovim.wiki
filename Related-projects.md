@@ -37,6 +37,7 @@ _If you're working on a Neovim GUI, include it (alphabetically) below!_
 | [Neovim Qt](https://github.com/equalsraf/neovim-qt)                           | Qt 5             | active (c. 2026-Apr)    |
 | [neovim-gnome-terminal-wrapper](https://github.com/fmoralesc/neovim-gnome-terminal-wrapper) | gnome-terminal  |           |
 | [neovim-gtk](https://github.com/daa84/neovim-gtk)                             | GTK/Rust UI      | inactive (c. 2022-Jan)  |
+| [Nimb](https://github.com/foxacid7cd/Nimb)                                    | Swift/Metal (macOS) | active (c. 2026-Dec) |
 | [nvim-emacs-ui](https://github.com/altermo/nvim-emacs-ui)                     | Emacs            | active (c. 2026-Apr)    |
 | [nvim-gpui](https://github.com/imkerberos/nvim-gpui)                          | GPUI/Rust UI (macOS/Linux/Windows) | active (c. 2026-Nov) |
 | [nvim-ui](https://github.com/sakhnik/nvim-ui)                                 | C++/Gtk          | inactive (c. 2022-Dec)  |
